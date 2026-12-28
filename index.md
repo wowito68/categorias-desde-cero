@@ -27,6 +27,6 @@ Un curso abierto de teoría de categorías con una meta concreta: aprender el le
 
 **Primera clase:** 01 Categorías y composición → 01 Objetos, flechas y composición.
 
-**Estado:** curso en construcción. Ya está disponible el módulo 01 completo (cuatro clases). Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
+**Estado:** curso en construcción. Ya está disponible el módulo 01 completo (cuatro clases) y empezó el módulo 02, sobre construcciones universales. Publicaremos cada unidad cuando sus explicaciones, ejercicios y código estén revisados.
 
 [Comenzar por las categorías]({{ "/categorias/" | relative_url }})
